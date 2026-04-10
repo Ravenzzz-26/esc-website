@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "产品服务",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "title": "ESC英览在线",
+    "subtitle": "中国企业出海中东的专业伙伴",
+    "description": "总部位于中国，深耕中东市场，为您提供市场研究、渠道拓展、品牌推广、合规支持等全方位服务",
+    "cta": "了解更多",
+    "contact": "联系我们"
+  },
+  "services": {
+    "title": "我们的服务",
+    "subtitle": "全方位助力中国企业开拓中东市场",
+    "items": {
+      "research": {
+        "title": "市场研究与产品适配分析",
+        "description": "深入了解中东市场环境，分析产品适配性，提供专业的市场调研报告"
+      },
+      "channels": {
+        "title": "商务渠道拓展与客户对接",
+        "description": "建立本地商务网络，对接优质客户资源，促成实质性商业合作"
+      },
+      "branding": {
+        "title": "展示代理与品牌推广",
+        "description": "专业的品牌推广服务，提升企业在中东市场的知名度和影响力"
+      },
+      "compliance": {
+        "title": "本地公司设立与合规支持",
+        "description": "协助完成公司注册、合规审查等手续，确保业务合法合规运营"
+      },
+      "finance": {
+        "title": "融资与支付等配套服务",
+        "description": "提供融资对接、支付解决方案等配套金融服务支持"
+      }
+    }
+  },
+  "about": {
+    "title": "关于ESC",
+    "subtitle": "中国企业出海中东的专业伙伴",
+    "description": "ESC总部设于中国，在中东多个核心国家拥有本地合作网络与资源团队。我们以「高性价比、落地快、通渠道」为核心优势，已成功协助多家中国企业打入中东制造、能源、工程、轻工等多个行业场景，促成实质性商业合作。",
+    "advantages": {
+      "title": "核心优势",
+      "cost": {
+        "title": "高性价比",
+        "description": "优化资源配置，降低出海成本"
+      },
+      "speed": {
+        "title": "落地快",
+        "description": "快速响应，高效执行"
+      },
+      "channels": {
+        "title": "通渠道",
+        "description": "深耕本地，资源丰富"
+      }
+    }
+  },
+  "partners": {
+    "title": "合作企业",
+    "subtitle": "携手优质企业，共创中东商机",
+    "helan": {
+      "name": "和兰透平",
+      "product": "工业透平设备",
+      "description": "专业从事工业透平设备研发制造，产品广泛应用于能源、化工等领域"
+    },
+    "qiaolong": {
+      "name": "侨龙应急",
+      "product": "应急救援装备",
+      "description": "专注于应急救援装备研发制造，为各类应急场景提供专业解决方案"
+    },
+    "yidian": {
+      "name": "一电航空",
+      "product": "无人机系统",
+      "description": "领先的无人机系统提供商，产品涵盖工业级无人机及配套解决方案"
+    }
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "期待与您的合作",
+    "form": {
+      "name": "您的姓名",
+      "email": "电子邮箱",
+      "company": "公司名称",
+      "message": "留言内容",
+      "submit": "发送消息",
+      "success": "消息已发送，我们会尽快与您联系"
+    },
+    "info": {
+      "title": "联系信息",
+      "address": "总部地址",
+      "phone": "联系电话",
+      "email": "电子邮箱"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 ESC英览在线. 保留所有权利."
+  },
+  "language": {
+    "zh": "中文",
+    "en": "English",
+    "ar": "العربية"
+  }
+}

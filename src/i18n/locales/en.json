@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "ESC Global",
+    "subtitle": "Your Professional Partner for China-Middle East Business",
+    "description": "Headquartered in China with extensive local networks across the Middle East, we provide comprehensive services including market research, channel expansion, brand promotion, and compliance support.",
+    "cta": "Learn More",
+    "contact": "Contact Us"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive Solutions for Chinese Enterprises Entering the Middle East",
+    "items": {
+      "research": {
+        "title": "Market Research & Product Adaptation",
+        "description": "Deep understanding of Middle East markets, product adaptation analysis, and professional market research reports"
+      },
+      "channels": {
+        "title": "Business Channel Development",
+        "description": "Establish local business networks, connect with quality client resources, and facilitate substantive commercial cooperation"
+      },
+      "branding": {
+        "title": "Exhibition Agency & Brand Promotion",
+        "description": "Professional brand promotion services to enhance your company's visibility and influence in the Middle East market"
+      },
+      "compliance": {
+        "title": "Local Company Setup & Compliance",
+        "description": "Assist with company registration, compliance review, and ensure legal and compliant business operations"
+      },
+      "finance": {
+        "title": "Financing & Payment Services",
+        "description": "Provide financing connections, payment solutions, and supporting financial services"
+      }
+    }
+  },
+  "about": {
+    "title": "About ESC",
+    "subtitle": "Your Professional Partner for China-Middle East Business",
+    "description": "ESC is headquartered in China with local partnership networks and resource teams across multiple core Middle Eastern countries. With 'high cost-effectiveness, fast implementation, and channel access' as our core advantages, we have successfully assisted numerous Chinese enterprises in entering Middle Eastern manufacturing, energy, engineering, and light industry sectors, facilitating substantive commercial cooperation.",
+    "advantages": {
+      "title": "Core Advantages",
+      "cost": {
+        "title": "Cost-Effective",
+        "description": "Optimize resource allocation and reduce overseas expansion costs"
+      },
+      "speed": {
+        "title": "Fast Implementation",
+        "description": "Quick response and efficient execution"
+      },
+      "channels": {
+        "title": "Channel Access",
+        "description": "Deep local expertise with abundant resources"
+      }
+    }
+  },
+  "partners": {
+    "title": "Partner Companies",
+    "subtitle": "Collaborating with Quality Enterprises to Create Middle East Business Opportunities",
+    "helan": {
+      "name": "Helan Turbine",
+      "product": "Industrial Turbine Equipment",
+      "description": "Specializing in R&D and manufacturing of industrial turbine equipment, widely used in energy and chemical industries"
+    },
+    "qiaolong": {
+      "name": "Qiaolong Emergency",
+      "product": "Emergency Rescue Equipment",
+      "description": "Focused on R&D and manufacturing of emergency rescue equipment, providing professional solutions for various emergency scenarios"
+    },
+    "yidian": {
+      "name": "Yidian Aviation",
+      "product": "UAV Systems",
+      "description": "Leading UAV system provider, offering industrial-grade drones and supporting solutions"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Looking Forward to Working with You",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "company": "Company Name",
+      "message": "Message",
+      "submit": "Send Message",
+      "success": "Message sent successfully. We will contact you soon."
+    },
+    "info": {
+      "title": "Contact Information",
+      "address": "Headquarters Address",
+      "phone": "Phone Number",
+      "email": "Email Address"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 ESC Global. All rights reserved."
+  },
+  "language": {
+    "zh": "中文",
+    "en": "English",
+    "ar": "العربية"
+  }
+}
